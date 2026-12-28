@@ -1,0 +1,47 @@
+progress a=25/500 quads=84816564 elapsed=2s
+progress a=50/500 quads=131136264 elapsed=3s
+progress a=75/500 quads=151075478 elapsed=4s
+progress a=100/500 quads=157280039 elapsed=4s
+progress a=125/500 quads=158229114 elapsed=4s
+progress a=150/500 quads=158243261 elapsed=4s
+progress a=175/500 quads=158243261 elapsed=4s
+progress a=200/500 quads=158243261 elapsed=4s
+progress a=225/500 quads=158243261 elapsed=4s
+progress a=250/500 quads=158243261 elapsed=4s
+progress a=275/500 quads=158243261 elapsed=4s
+progress a=300/500 quads=158243261 elapsed=4s
+progress a=325/500 quads=158243261 elapsed=4s
+progress a=350/500 quads=158243261 elapsed=4s
+progress a=375/500 quads=158243261 elapsed=4s
+progress a=400/500 quads=158243261 elapsed=4s
+progress a=425/500 quads=158243261 elapsed=4s
+progress a=450/500 quads=158243261 elapsed=4s
+progress a=475/500 quads=158243261 elapsed=4s
+progress a=500/500 quads=158243261 elapsed=4s
+N=500 quads=158243261 full_checks=2985 elapsed=4s
+record g4=3 at n=1 witness 1 1 1 1
+record g4=4 at n=4 witness 1 2 2 3
+record g4=5 at n=8 witness 2 2 2 7
+record g4=6 at n=9 witness 2 3 3 7
+record g4=7 at n=16 witness 3 5 7 8
+record g4=8 at n=28 witness 1 7 13 15
+record g4=9 at n=32 witness 5 6 7 23
+record g4=10 at n=36 witness 3 5 15 23
+record g4=11 at n=49 witness 7 7 23 23
+record g4=12 at n=56 witness 7 15 23 23
+record g4=13 at n=81 witness 11 23 29 31
+record g4=15 at n=128 witness 23 23 35 62
+record g4=16 at n=144 witness 23 43 47 47
+record g4=17 at n=192 witness 23 62 62 62
+record g4=19 at n=256 witness 47 59 62 107
+sum g4(1..500)=7236 mean=14.472000 max=19
+main enumeration prefix N=500 identical
+alt N=500 quads=158243261
+independent alt implementation N=500 identical
+witnesses: 2000/2000 exact factorial + Legendre OK
+seed g3 witnesses exact, g4>=g3+1 OK
+brute force optimality n<=40 OK
+negative controls: 4/4 rejected
+sum g4(1..2000)=40370 mean=20.185000 max=28
+records: [(3, 1, (1, 1, 1, 1)), (4, 4, (1, 2, 2, 3)), (5, 8, (2, 2, 2, 7)), (6, 9, (2, 3, 3, 7)), (7, 16, (3, 5, 7, 8)), (8, 28, (1, 7, 13, 15)), (9, 32, (5, 6, 7, 23)), (10, 36, (3, 5, 15, 23)), (11, 49, (7, 7, 23, 23)), (12, 56, (7, 15, 23, 23)), (13, 81, (11, 23, 29, 31)), (15, 128, (23, 23, 35, 62)), (16, 144, (23, 43, 47, 47)), (17, 192, (23, 62, 62, 62)), (19, 256, (47, 59, 62, 107)), (20, 512, (23, 71, 215, 223)), (22, 513, (47, 122, 127, 239)), (24, 768, (79, 223, 239, 251)), (25, 1026, (110, 223, 239, 479)), (26, 1056, (95, 239, 239, 509)), (27, 1536, (239, 239, 447, 638)), (28, 1552, (239, 383, 479, 479))]
+ALL CHECKS PASS
